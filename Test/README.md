@@ -73,16 +73,17 @@ The tunnel was leaky, the smoke too thin, the flow anything but uniform, and the
 
 ## 🚀 Next Time
 
-I have a 3D printer now, so the structure will actually hold together. I want to look at how F1 teams design their tunnels, with the moving belt at the bottom. I’ll find a way to get denser smoke, maybe with a fog machine. I’ll stick an anemometer in there too, so I can measure the speed properly. And this time, I’ll design everything in SolidWorks before printing it on the Bambu A1.  
+If I ever revisit this project, I’d want to approach it properly:
+stronger structure, proper manufacturing, cleaner airflow, better measurements, and less reliance on cardboard engineering.
 
-The goal is simple. Learn even more than before, by actually doing it.  
+But honestly, this project already achieved what it needed to. I learned more from building this thing than I ever expected to.
 
 ## 🏁 The End
 
-Thanks for reading. I don’t think I’ll revisit this version again.  
-I may plan an improved v2 someday, or maybe I won't... 
+Thanks for reading!   
+I don’t think I’ll revisit this version again, but I’m glad I built it in the first place.
 
-**I guess we will never know!**
+I guess we’ll see what ridiculous project replaces it next.
 
 
 
