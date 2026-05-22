@@ -30,7 +30,7 @@ Build a low-cost wind tunnel from recycled materials to visualise airflow over s
 
 ---
 
-## 🚦 Next Steps   
+## 🚦 Potential Future Improvements 
 - Add a secure honeycomb mesh for straighter flow.  
 - Use a ducted design and better proportions.
 - Upgrade to 3D-printed parts for structure.  
