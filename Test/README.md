@@ -79,9 +79,10 @@ The goal is simple. Learn even more than before, by actually doing it.
 
 ## 🏁 The End
 
-Thanks for reading. I don’t think I’ll revisit this version again, but I’m already planning the sequel.  
+Thanks for reading. I don’t think I’ll revisit this version again.  
+I may plan an improved v2 someday, or maybe I won't... 
 
-**Mini Wind Tunnel Mark II. Coming soon!**
+**I guess we will never know!**
 
 
 
